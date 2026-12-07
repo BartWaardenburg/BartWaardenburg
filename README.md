@@ -30,11 +30,6 @@ It ships as a CLI, a GitHub Action, a GitLab template, a VS Code extension, and 
 - [**srcmap**](https://github.com/fallow-rs/srcmap): a source map SDK for Rust tooling. It parses, generates, remaps, composes, and symbolicates source maps (ECMA-426).
 - [**oxc-coverage**](https://github.com/fallow-rs/oxc-coverage): faster Istanbul-compatible coverage instrumentation on the Oxc AST.
 
-## Other projects
-
-- [**spaceship-mcp**](https://github.com/BartWaardenburg/spaceship-mcp): an MCP server for the Spaceship registrar (domains, DNS, contacts).
-- [**recraft-mcp-server**](https://github.com/BartWaardenburg/recraft-mcp-server): an MCP server for image generation with the Recraft API.
-
 ---
 
 [waardenburg.dev](https://waardenburg.dev) · [X](https://x.com/bartwaardenburg) · [LinkedIn](https://linkedin.com/in/bartwaardenburg) · [Sponsor fallow](https://github.com/sponsors/fallow-rs)
