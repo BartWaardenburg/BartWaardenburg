@@ -4,7 +4,7 @@ I build open-source developer tools for TypeScript, JavaScript, and Rust.
 
 ## fallow
 
-[**fallow**](https://github.com/fallow-rs/fallow) keeps TypeScript and JavaScript codebases clean without reading every line. One command catches:
+[**fallow**](https://github.com/fallow-rs/fallow) helps you keep TypeScript and JavaScript codebases clean without reading every line. One command catches:
 
 - dead code (unused files, exports, types, members, and dependencies, with safe auto-fix)
 - duplicated code across JS, TS, CSS, Vue, Svelte, and Astro
